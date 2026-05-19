@@ -1,0 +1,91 @@
+.task-one div{
+    background: rgb(193, 175, 231);
+    /* margin-bottom: 20px; */
+    /* margin: 0 0 20px 0 ; */
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+}
+.task-one{
+    height: 300px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+    /* justify-content: center; */
+    /* justify-content: start; */
+    justify-content: end; 
+    /* align-items: center;
+    align-items: start; */
+    align-items: end;
+
+}
+
+/* Вторая */
+
+*{
+    box-sizing: border-box;
+}
+.task-two div{
+    background: rgb(223, 160, 208);
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+}
+.task-two{
+    height: 700px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content:center; 
+    align-items:start;
+}
+
+.container{
+    width:50vw;
+    padding: 2%;
+    margin: 50px auto;
+    box-shadow:0 0 10px 5px rgba(0, 0, 0, 0.305);
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+}
+.container .icons{
+    width: 100%;
+    /* margin: 10px auto 20px; */
+}
+.container .icons img{
+    width: 100%;
+    height: 100%;
+}
+.container .loading{
+    width: 100%;
+}
+.container .loading .uploading{
+    display: flex;
+    border: 1px solid rgb(16, 54, 92);
+    margin: 20px auto;
+    /* padding: 8px; */
+}
+.container .loading .uploading-left{
+    padding: 5px 10px ;
+    background:rgba(38, 116, 194, 0.468) ;
+    width: 40%;
+    text-transform: uppercase;
+}
+.container .loading .uploading-right{
+    padding: 5px 10px ;
+    width: 60%;
+    text-align: right;
+}
+.container .btn button{
+    width: 100%;
+    color: #ffffff;
+    background: rgb(18, 102, 186);
+    text-transform: uppercase;
+    padding: 8px 20px ;
+    border: none;
+    font-size: 12px;
+}
+.container .btn button:hover{
+    background-color: blueviolet;
+}
